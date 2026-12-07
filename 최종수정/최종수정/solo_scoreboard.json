@@ -1,0 +1,55 @@
+{
+  "EASY": {
+    "best_score": 229,
+    "best_stage": 1,
+    "records": [
+      {
+        "score": 229,
+        "stage": 1,
+        "lines": 0,
+        "date": "12/02 22:40"
+      }
+    ]
+  },
+  "NORMAL": {
+    "best_score": 0,
+    "best_stage": 1,
+    "records": []
+  },
+  "HARD": {
+    "best_score": 8425,
+    "best_stage": 3,
+    "records": [
+      {
+        "score": 8425,
+        "stage": 3,
+        "lines": 30,
+        "date": "12/07 00:23"
+      },
+      {
+        "score": 1768,
+        "stage": 1,
+        "lines": 4,
+        "date": "12/08 01:36"
+      },
+      {
+        "score": 1688,
+        "stage": 1,
+        "lines": 6,
+        "date": "12/07 00:16"
+      },
+      {
+        "score": 301,
+        "stage": 1,
+        "lines": 0,
+        "date": "12/06 23:52"
+      },
+      {
+        "score": 285,
+        "stage": 1,
+        "lines": 0,
+        "date": "12/06 23:51"
+      }
+    ]
+  }
+}
